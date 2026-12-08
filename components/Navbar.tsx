@@ -10,6 +10,7 @@ import {
   IconInfo,
   IconLandmark,
   IconMenu,
+  IconSparkles,
   IconTable,
   IconX,
 } from "./icons";
@@ -20,6 +21,7 @@ const LINKS = [
   { href: "/tables", label: "جداول البيانات", icon: IconTable },
   { href: "/pdf", label: "محرر PDF", icon: IconFileText },
   { href: "/convert", label: "التحويل", icon: IconImage },
+  { href: "/assistant", label: "المساعد الذكي", icon: IconSparkles },
   { href: "/about", label: "حول التطبيق", icon: IconInfo },
 ];
 
@@ -45,7 +47,7 @@ export default function Navbar() {
 
         <nav className="ms-auto hidden items-center gap-1 md:flex">
           {LINKS.map((l) => {
-            const active = pathname === l.href;
+            const active = pathname === l.href || (l.href !== "/" && pathname.startsWith(`${l.href}/`));
             return (
               <Link
                 key={l.href}
@@ -75,7 +77,7 @@ export default function Navbar() {
       {open && (
         <nav className="border-t border-white/10 px-4 py-2 md:hidden">
           {LINKS.map((l) => {
-            const active = pathname === l.href;
+            const active = pathname === l.href || (l.href !== "/" && pathname.startsWith(`${l.href}/`));
             return (
               <Link
                 key={l.href}

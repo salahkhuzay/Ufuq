@@ -272,3 +272,41 @@ export function IconArrowDown({ className }: IconProps) {
     </Base>
   );
 }
+
+export function IconSparkles({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="m12 3-1.2 4.2L7 8.5l3.8 1.3L12 14l1.2-4.2L17 8.5l-3.8-1.3z" />
+      <path d="m19 14-.7 2.3L16 17l2.3.7L19 20l.7-2.3L22 17l-2.3-.7z" />
+      <path d="m5 14-.6 1.9L2.5 16l1.9.6L5 18.5l.6-1.9 1.9-.6-1.9-.6z" />
+    </Base>
+  );
+}
+
+export function IconArrowLeft({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M19 12H5" />
+      <path d="m12 19-7-7 7-7" />
+    </Base>
+  );
+}
+
+export function IconShield({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      <path d="m9 12 2 2 4-4" />
+    </Base>
+  );
+}
+
+export function IconCode({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="m8 9-4 3 4 3" />
+      <path d="m16 9 4 3-4 3" />
+      <path d="m14 5-4 14" />
+    </Base>
+  );
+}
