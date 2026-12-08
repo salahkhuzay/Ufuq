@@ -1,0 +1,91 @@
+@import "tailwindcss" source(none);
+@source "./";
+@source "../components";
+
+/* ثيم المنصة: ألوان رسمية هادئة مريحة للعين + خطوط عربية واضحة */
+@theme inline {
+  --font-sans: "Tajawal", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-display: "Cairo", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+
+  /* درجات الكحلي الرسمي */
+  --color-brand-50: #eef4fa;
+  --color-brand-100: #d9e7f3;
+  --color-brand-200: #b3cde4;
+  --color-brand-300: #84abd0;
+  --color-brand-400: #5483b4;
+  --color-brand-500: #35679a;
+  --color-brand-600: #26517e;
+  --color-brand-700: #1e4266;
+  --color-brand-800: #173653;
+  --color-brand-900: #122a41;
+  --color-brand-950: #0a1c2e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-100 text-slate-800 antialiased;
+}
+
+/* شريط تمرير أنيق وهادئ */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c3cedb;
+  border-radius: 999px;
+  border: 2px solid #f1f5f9;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a8bf;
+}
+
+::selection {
+  background: #b3cde4;
+}
+
+@layer components {
+  /* بطاقة بيضاء بزوايا مستديرة */
+  .card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+  }
+
+  /* الأزرار الأساسية */
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-bold transition-colors disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-brand-700 text-white hover:bg-brand-800;
+  }
+  .btn-accent {
+    @apply bg-teal-600 text-white hover:bg-teal-700;
+  }
+  .btn-ghost {
+    @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-50;
+  }
+  .btn-danger {
+    @apply border border-red-200 bg-red-50 text-red-700 hover:bg-red-100;
+  }
+
+  /* حقول الإدخال */
+  .input {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-700 outline-none transition focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
+  }
+
+  /* أزرار الأدوات في شريط الأدوات */
+  .tool-btn {
+    @apply inline-flex cursor-pointer items-center gap-1.5 rounded-xl border px-3 py-2 text-sm font-bold transition-colors;
+  }
+  .tool-btn-active {
+    @apply border-brand-600 bg-brand-50 text-brand-700;
+  }
+  .tool-btn-idle {
+    @apply border-slate-200 bg-white text-slate-600 hover:bg-slate-50;
+  }
+}
