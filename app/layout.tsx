@@ -12,7 +12,7 @@ import { AppProvider } from "@/context/AppContext";
 export const metadata: Metadata = {
   title: "أُفق (Ufuq) | بيئة عمل مكتبية مصغّرة",
   description:
-    "أدوات مكتبية متكاملة باللغة العربية لتجهيز الكتب الرسمية وتحرير الجداول وملفات PDF — تعمل بالكامل داخل المتصفح.",
+    "أدوات مكتبية متكاملة باللغة العربية لتجهيز الكتب الرسمية وتحرير الجداول وملفات PDF — مع معالجة الأدوات الأساسية في المتصفح ومساعد اختياري عبر مزود خارجي.",
 };
 
 /**
@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Navbar />
           <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 pb-16">{children}</main>
           <footer className="border-t border-slate-200 bg-white py-4 pb-14 text-center text-xs text-slate-500">
-            أُفق (Ufuq) — تتم جميع المعالجات داخل متصفحك دون رفع ملفاتك إلى أي خادم.
+            أُفق (Ufuq) — تعمل الأدوات الأساسية محلياً؛ يُرسل النص إلى مزود خارجي عند استخدام المساعد الذكي بعد موافقتك.
           </footer>
           <StatusBar />
           <ToastStack />

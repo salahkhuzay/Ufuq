@@ -16,7 +16,7 @@ export default function AssistantPage() {
         <div className="absolute -left-10 -top-12 h-56 w-56 rounded-full bg-violet-500/10 blur-2xl" />
         <div className="absolute -bottom-24 right-1/3 h-64 w-64 rounded-full bg-teal-400/10 blur-3xl" />
       </section>
-      <div className="flex flex-wrap items-center gap-4 rounded-2xl border border-slate-200 bg-white px-5 py-4 text-sm text-slate-600"><IconShield className="h-5 w-5 text-teal-600" /><span>ملفاتك لا تُحفظ في المتصفح بعد مغادرة الصفحة، ولا تُعدّل تلقائياً.</span></div>
+      <div className="flex flex-wrap items-center gap-4 rounded-2xl border border-slate-200 bg-white px-5 py-4 text-sm text-slate-600"><IconShield className="h-5 w-5 text-teal-600" /><span>تُعرض ملفات PDF محلياً. يُرسل النص المستخرج للمزود الخارجي فقط عند طلب اقتراح بعد موافقتك. احفظ عملك قبل مغادرة الصفحة.</span></div>
       <AIWorkbench />
     </div>
   );
