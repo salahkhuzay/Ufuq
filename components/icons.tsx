@@ -310,3 +310,65 @@ export function IconCode({ className }: IconProps) {
     </Base>
   );
 }
+
+export function IconBookmark({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M6 4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18l-6-4-6 4z" />
+    </Base>
+  );
+}
+
+export function IconClock({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </Base>
+  );
+}
+
+export function IconSettings({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z" />
+      <path d="m19.4 15 .1.1a2 2 0 0 1-2.8 2.8l-.1-.1a2 2 0 0 0-3.4 1.4V19a2 2 0 0 1-4 0v-.2a2 2 0 0 0-3.4-1.4l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A2 2 0 0 0 3.6 11H3.5a2 2 0 0 1 0-4h.2a2 2 0 0 0 1.4-3.4L5 3.5a2 2 0 1 1 2.8-2.8l.1.1A2 2 0 0 0 11.3 0h.2a2 2 0 0 1 4 0v.2a2 2 0 0 0 3.4 1.4l.1-.1A2 2 0 1 1 21.8 4l-.1.1A2 2 0 0 0 23.1 7h.2a2 2 0 0 1 0 4h-.2a2 2 0 0 0-1.4 3.4z" transform="translate(-1.5 1.5) scale(.88)" />
+    </Base>
+  );
+}
+
+export function IconMore({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <circle cx="5" cy="12" r="1" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="12" r="1" fill="currentColor" stroke="none" />
+      <circle cx="19" cy="12" r="1" fill="currentColor" stroke="none" />
+    </Base>
+  );
+}
+
+export function IconChevronDown({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="m6 9 6 6 6-6" />
+    </Base>
+  );
+}
+
+export function IconFilePdf({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+      <path d="M14 2v6h6M8 15h2a2 2 0 0 0 0-4H8v6M13 17v-6h2a2 2 0 0 1 0 4h-2M19 11h-3v6" />
+    </Base>
+  );
+}
+
+export function IconFileSpreadsheet({ className }: IconProps) {
+  return (
+    <Base className={className}>
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M3 9h18M9 3v18M15 3v18M3 15h18" />
+    </Base>
+  );
+}
